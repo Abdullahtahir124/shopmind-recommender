@@ -1,0 +1,16 @@
+# Live demo (Streamlit Community Cloud installs these)
+streamlit==1.69.0
+plotly>=5.20
+pandas>=2.1
+numpy>=1.26
+# Data-mining pipeline and notebooks
+scipy>=1.11
+scikit-learn>=1.3
+pyarrow>=14
+matplotlib>=3.8
+seaborn>=0.13
+mlxtend>=0.23
+networkx>=3.2
+# Optional Next.js website API
+fastapi>=0.110
+uvicorn>=0.29

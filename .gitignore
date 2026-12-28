@@ -1,0 +1,9 @@
+# large raw downloads (re-created by the pipeline)
+data/raw/
+data/sample/
+# installed packages / builds
+frontend/node_modules/
+frontend/.next/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
